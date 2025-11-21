@@ -1,8 +1,8 @@
-🖥️ Tech Haven – Computer Store
+## 🖥️ Tech Haven – Computer Store
 
 A modern and responsive computer store website showcasing products, services, and contact information.
 
-🧭 Navigation
+## 🧭 Navigation
 
 Home
 
@@ -16,14 +16,14 @@ Contact
 
 Cart Icon: 🛒 (0)
 
-🎯 Hero Section
+## 🎯 Hero Section
 Premium Computers & Accessories
 
 Find the perfect tech solutions for work, gaming, and creativity.
 
 [Shop Now]
 
-🛍️ Featured Products
+## 🛍️ Featured Products
 1. Gaming PC Pro
 
 
@@ -48,7 +48,7 @@ Lightweight professional laptop
 RGB mechanical gaming keyboard
 💲 $129.99
 
-🧰 Our Services
+## 🧰 Our Services
 
 PC Repair – Fast and reliable computer repair
 
@@ -58,7 +58,7 @@ Data Recovery – Professional data restoration services
 
 IT Support – Business-level IT assistance
 
-🏢 About Tech Haven
+## 🏢 About Tech Haven
 Who We Are
 
 Serving the community since 2010 with premium computers and accessories.
@@ -85,6 +85,6 @@ Message
 
 Send Message
 
-🦶 Footer
+## 🦶 Footer
 
 © 2023 Tech Haven Computer Store. All rights reserved.
