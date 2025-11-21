@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Haven - Computer Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Tech Haven</h1>
+                <span>Computer Store</span>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <!-- Navigation -->
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Cart Icon -->
+            <div class="cart-icon">
+                <span>🛒</span>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Premium Computers & Accessories</h2>
+                <p>Find the perfect tech solutions for work, gaming, and creativity</p>
+                <button class="cta-button">Shop Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products" id="products">
+        <div class="container">
+            <h2>Featured Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="Gamingpc.webp" alt="Gaming PC">
+                    <h3>Gaming PC Pro</h3>
+                    <p>High-performance gaming desktop with RTX 4080</p>
+                    <div class="price">$1,899.99</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="laptop.jpeg" alt="Laptop">
+                    <h3>UltraBook X1</h3>
+                    <p>Lightweight laptop for professionals</p>
+                    <div class="price">$1,299.99</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="monitor.avif" alt="Monitor">
+                    <h3>4K Gaming Monitor</h3>
+                    <p>27-inch 144Hz IPS display</p>
+                    <div class="price">$499.99</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="keyboard.jpg" alt="Accessories">
+                    <h3>Mechanical Keyboard</h3>
+                    <p>RGB mechanical gaming keyboard</p>
+                    <div class="price">$129.99</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>PC Repair</h3>
+                    <p>Fast and reliable computer repair services</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Custom Builds</h3>
+                    <p>Custom PC builds tailored to your needs</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Data Recovery</h3>
+                    <p>Professional data recovery services</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>IT Support</h3>
+                    <p>Ongoing IT support for businesses</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Tech Haven</h2>
+                    <p>We've been serving the community with premium computer products and services since 2010. Our team of experts is dedicated to helping you find the perfect tech solutions.</p>
+                    <p>From gaming enthusiasts to business professionals, we have the products and expertise to meet all your computing needs.</p>
+                </div>
+                <div class="about-image">
+                    <img src="techimage.webp" alt="Our Store">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Visit Our Store</h3>
+                    <p>123 Tech Street, Digital City</p>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Email: info@techhaven.com</p>
+                    <p>Hours: Mon-Sat 9am-6pm</p>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Tech Haven Computer Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
